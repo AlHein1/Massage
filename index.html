@@ -1,0 +1,2206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Clinique du Sacrifice Pectoral — Notice n° 69-BIS (Édition Illustrée)</title>
+  <style>
+    :root {
+      --bg-canvas: #f4f1ea;
+      --bg-surface: #ffffff;
+      --bg-tint: #eef5f4;
+      --bg-blueprint: #f0f6f5;
+      --bg-warm: #fbf8f1;
+      --bg-alert: #fef2ee;
+      --bg-plus: #fdf0f3;
+
+      --ink: #172321;
+      --ink-soft: #3a4f4b;
+      --ink-muted: #5d736f;
+
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --teal-deep: #0b3f3c;
+      --teal-soft: #ccfbf1;
+      --teal-line: #99d5cf;
+
+      --terra: #c2410c;
+      --terra-soft: #ffedd5;
+      --terra-line: #fdba74;
+
+      --gold: #a16207;
+      --gold-soft: #fef9c3;
+
+      --plus: #9f1239;
+      --plus-soft: #ffe4e6;
+      --plus-line: #fda4af;
+
+      --border: #d5dfd9;
+      --border-strong: #9fb3ac;
+      --focus: #0f766e;
+
+      --font-serif: Georgia, Cambria, "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-card: 0 2px 6px rgba(17, 35, 33, 0.05), 0 12px 28px -12px rgba(17, 35, 33, 0.12);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.62;
+      background-color: var(--bg-canvas);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(15, 118, 110, 0.07) 0%, transparent 38%),
+        radial-gradient(circle at 88% 18%, rgba(194, 65, 12, 0.06) 0%, transparent 32%),
+        radial-gradient(rgba(15, 118, 110, 0.11) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 26px 26px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 2000;
+      background: var(--teal-deep);
+      color: #fff;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 0 0 var(--radius-sm) 0;
+    }
+    .skip-link:focus {
+      left: 0;
+      top: 0;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Bandeau parodique fixe */
+    .parody-banner {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: linear-gradient(90deg, var(--teal-deep) 0%, #134e4a 55%, var(--teal-deep) 100%);
+      color: #f8fafc;
+      padding: 0.65rem 1rem;
+      border-bottom: 3px solid #f59e0b;
+      box-shadow: 0 4px 14px rgba(11, 63, 60, 0.22);
+    }
+
+    .parody-banner-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .parody-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: #f59e0b;
+      color: #172321;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    /* Barre de navigation par pilules */
+    .nav-ribbon {
+      max-width: 1120px;
+      margin: 1rem auto 0;
+      padding: 0 1rem;
+    }
+
+    .nav-ribbon-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.45rem 0.75rem;
+      box-shadow: 0 2px 10px rgba(17, 35, 33, 0.04);
+      backdrop-filter: blur(6px);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-soft);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.38rem 0.7rem;
+      border-radius: 999px;
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .nav-links a:hover {
+      background-color: var(--bg-tint);
+      color: var(--teal-dark);
+    }
+
+    .edition-switch {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      background: var(--bg-tint);
+      border: 1px solid var(--teal-line);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 150ms ease;
+    }
+
+    .edition-switch:hover {
+      background: var(--teal-soft);
+    }
+
+    /* Container principal */
+    .shell {
+      max-width: 1120px;
+      margin: 1.5rem auto 3.5rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .card-section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      padding: 2.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (max-width: 680px) {
+      .card-section {
+        padding: 1.4rem 1.15rem;
+        border-radius: var(--radius-md);
+      }
+      .nav-ribbon-inner {
+        border-radius: var(--radius-md);
+        justify-content: center;
+      }
+    }
+
+    /* En-têtes de section */
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--bg-tint);
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      margin-bottom: 0.35rem;
+    }
+
+    .section-kicker::before {
+      content: "";
+      display: inline-block;
+      width: 18px;
+      height: 2px;
+      background: var(--teal);
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+      line-height: 1.22;
+      color: var(--ink);
+    }
+
+    .section-desc {
+      margin: 0.4rem 0 0;
+      color: var(--ink-soft);
+      font-size: 0.94rem;
+      max-width: 64ch;
+    }
+
+    /* 1. HERO / EN-TÊTE MONOGRAPHIE */
+    .hero-card {
+      background:
+        linear-gradient(135deg, #ffffff 0%, #f5faf9 58%, #eef6f5 100%);
+      border: 1px solid var(--border-strong);
+      border-top: 6px solid var(--teal);
+    }
+
+    .hero-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px dashed var(--border-strong);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-soft);
+    }
+
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .meta-chip {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .meta-chip--danger {
+      background: var(--bg-alert);
+      border-color: var(--terra-line);
+      color: var(--terra);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .hero-super {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 3.8vw, 2.7rem);
+      line-height: 1.12;
+      margin: 0 0 0.85rem;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 1.25rem;
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+    }
+
+    .hero-visual-panel {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.1rem;
+      box-shadow: inset 0 0 0 1px rgba(15, 118, 110, 0.06);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .hero-visual-caption {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-align: center;
+    }
+
+    .hero-regulatory {
+      margin-top: 1.75rem;
+      background: var(--bg-warm);
+      border: 1px solid #e5dcc5;
+      border-left: 5px solid var(--teal);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.25rem;
+      font-size: 0.92rem;
+    }
+
+    .hero-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.9rem;
+      margin-top: 1rem;
+    }
+
+    @media (max-width: 760px) {
+      .hero-pillars {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pillar-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 0.9rem;
+      font-size: 0.85rem;
+    }
+
+    .pillar-card--warn {
+      border-top: 3px solid var(--terra);
+    }
+
+    .pillar-card--amber {
+      border-top: 3px solid #d97706;
+    }
+
+    .pillar-card--teal {
+      border-top: 3px solid var(--teal);
+    }
+
+    .pillar-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    /* 2. POSOLOGIE & ILLUSTRATIONS */
+    .protocols-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    @media (max-width: 920px) {
+      .protocols-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .proto-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: #ffffff;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .proto-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -10px rgba(17, 35, 33, 0.16);
+    }
+
+    .proto-blueprint {
+      background: var(--bg-blueprint);
+      background-image:
+        linear-gradient(to right, rgba(15, 118, 110, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 118, 110, 0.08) 1px, transparent 1px);
+      background-size: 16px 16px;
+      border-bottom: 1px solid var(--border);
+      padding: 0.9rem 1rem 0.6rem;
+      position: relative;
+    }
+
+    .proto-blueprint-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--teal-dark);
+      margin-bottom: 0.45rem;
+    }
+
+    .zone-pill {
+      background: #ffffff;
+      border: 1px solid var(--teal-line);
+      color: var(--teal-deep);
+      padding: 0.12rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.68rem;
+    }
+
+    .proto-svg {
+      display: block;
+      width: 100%;
+      height: 152px;
+    }
+
+    .proto-body {
+      padding: 1.15rem 1.2rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .proto-name {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--ink);
+    }
+
+    .proto-list {
+      margin: 0;
+      padding-left: 1.15rem;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+    }
+
+    .proto-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    .proto-dosage {
+      margin-top: auto;
+      background: var(--bg-warm);
+      border: 1px dashed #d6cbb3;
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 0.8rem;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+
+    .proto-footer {
+      padding: 0.9rem 1.2rem 1.05rem;
+      border-top: 1px solid var(--bg-tint);
+      background: #fafcfb;
+    }
+
+    .price-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .price-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .price-value {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--teal-dark);
+    }
+
+    .devotion-row {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+      margin-bottom: 0.28rem;
+    }
+
+    .devotion-bar {
+      height: 8px;
+      background: #e2ece9;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .devotion-bar > span {
+      display: block;
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--teal) 0%, #14b8a6 100%);
+    }
+
+    /* Options */
+    .options-wrap {
+      background: var(--bg-tint);
+      border: 1px solid var(--teal-line);
+      border-radius: var(--radius-md);
+      padding: 1.2rem;
+    }
+
+    .options-title {
+      margin: 0 0 0.9rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--teal-deep);
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    @media (max-width: 720px) {
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .opt-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1rem;
+      display: grid;
+      grid-template-columns: 56px 1fr;
+      gap: 0.9rem;
+      align-items: start;
+    }
+
+    .opt-icon-box {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-blueprint);
+      border: 1px solid var(--teal-line);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .opt-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.4rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .opt-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .opt-price {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--teal);
+    }
+
+    .opt-desc {
+      margin: 0 0 0.4rem;
+      font-size: 0.86rem;
+      color: var(--ink-soft);
+    }
+
+    .opt-meta {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    /* 3. GRAPHIQUE + TABLEAU CLINIQUE */
+    .chart-panel {
+      background: #fafcfb;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .chart-panel-title {
+      margin: 0 0 0.25rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--teal-dark);
+    }
+
+    .chart-panel-sub {
+      margin: 0 0 0.75rem;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .chart-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .clinical-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: left;
+      background: #ffffff;
+    }
+
+    .clinical-table th {
+      background: var(--teal-deep);
+      color: #f8fafc;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.85rem 0.95rem;
+    }
+
+    .clinical-table td {
+      padding: 0.85rem 0.95rem;
+      border-bottom: 1px solid #e6edea;
+      vertical-align: top;
+      color: var(--ink-soft);
+    }
+
+    .clinical-table tr:nth-child(even) td {
+      background: #f8fbfa;
+    }
+
+    .clinical-table td:first-child {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .score-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid #fde047;
+      white-space: nowrap;
+    }
+
+    .score-pill--max {
+      background: var(--bg-alert);
+      color: var(--terra);
+      border-color: var(--terra-line);
+    }
+
+    .table-note {
+      margin: 0.7rem 0 0;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    /* 4. PRISE DE RENDEZ-VOUS + VISUEL CALENDRIER */
+    .split-layout {
+      display: grid;
+      grid-template-columns: 0.78fr 1.22fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .split-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .illustration-box {
+      background: var(--bg-blueprint);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .illustration-box figcaption {
+      margin-top: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    .form-panel {
+      background: #fafcfb;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    @media (max-width: 640px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.32rem;
+    }
+
+    .field--full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .field-hint {
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+    }
+
+    .input-ctrl {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.6rem 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      color: var(--ink);
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      appearance: none;
+    }
+
+    select.input-ctrl {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%230f766e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0.75rem center;
+      padding-right: 2.25rem;
+    }
+
+    textarea.input-ctrl {
+      min-height: 82px;
+      resize: vertical;
+    }
+
+    .btn-row {
+      margin-top: 1.1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 46px;
+      padding: 0.65rem 1.3rem;
+      background: var(--teal);
+      color: #ffffff;
+      border: 1px solid var(--teal-dark);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 150ms ease, transform 80ms ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--teal-dark);
+    }
+
+    .btn-primary:active {
+      transform: translateY(1px);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--teal-dark);
+      border: 2px solid var(--teal);
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-tint);
+    }
+
+    .local-badge {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+    }
+
+    .feedback-box {
+      margin-top: 1.1rem;
+      padding: 0.95rem 1.1rem;
+      background: var(--bg-alert);
+      border: 1px solid var(--terra-line);
+      border-left: 5px solid var(--terra);
+      border-radius: var(--radius-sm);
+      display: none;
+      font-size: 0.9rem;
+    }
+
+    .feedback-box.is-visible {
+      display: block;
+      animation: popIn 200ms ease-out;
+    }
+
+    .feedback-title {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--terra);
+      margin-bottom: 0.3rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    /* 5. RECRUTEMENT + ORGANIGRAMME */
+    .org-wrap {
+      background: #fafcfb;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .org-caption {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      text-align: center;
+      margin-top: 0.35rem;
+    }
+
+    .jobs-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.9rem;
+      margin-bottom: 1.25rem;
+    }
+
+    @media (max-width: 780px) {
+      .jobs-strip {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .job-tile {
+      background: var(--bg-warm);
+      border: 1px solid #e5dcc5;
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 1rem;
+      font-size: 0.86rem;
+    }
+
+    .job-tile strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      color: var(--teal-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    /* 6. FAQ & MODE MAUVAISE FOI + */
+    .faq-controls {
+      display: grid;
+      grid-template-columns: 1fr auto auto;
+      gap: 1rem;
+      align-items: center;
+      background: var(--bg-tint);
+      border: 1px solid var(--teal-line);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.25rem;
+      transition: background-color 220ms ease, border-color 220ms ease;
+    }
+
+    @media (max-width: 820px) {
+      .faq-controls {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .faq-controls.mode-plus-active {
+      background: var(--bg-plus);
+      border-color: var(--plus-line);
+    }
+
+    .mode-badge {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--teal-dark);
+      display: block;
+    }
+
+    .faq-controls.mode-plus-active .mode-badge {
+      color: var(--plus);
+    }
+
+    .mode-caption {
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+    }
+
+    .sincerity-gauge {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 145px;
+    }
+
+    .gauge-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .btn-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 46px;
+      padding: 0.65rem 1.2rem;
+      border-radius: 999px;
+      background: var(--teal-deep);
+      color: #ffffff;
+      border: 2px solid var(--teal-deep);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background-color 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-toggle:hover {
+      background: var(--teal-dark);
+    }
+
+    .btn-toggle[aria-pressed="true"] {
+      background: var(--plus);
+      border-color: var(--plus);
+    }
+
+    .btn-toggle[aria-pressed="true"]:hover {
+      background: #881337;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: #ffffff;
+      transition: border-color 200ms ease;
+    }
+
+    .faq-item.mode-plus-item {
+      border-color: var(--plus-line);
+    }
+
+    .faq-btn {
+      width: 100%;
+      min-height: 50px;
+      padding: 0.95rem 1.15rem;
+      background: none;
+      border: 0;
+      text-align: left;
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .faq-btn:hover {
+      background: #f7faf9;
+    }
+
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      color: var(--teal);
+      transition: transform 200ms ease;
+    }
+
+    .faq-btn[aria-expanded="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      padding: 0.95rem 1.15rem 1.1rem;
+      border-top: 1px solid #e7eeeb;
+      background: #fbfdfc;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    .faq-item.mode-plus-item .faq-panel {
+      background: #fff8f9;
+      border-top-color: var(--plus-line);
+    }
+
+    .faq-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 0.14rem 0.55rem;
+      border-radius: 999px;
+      background: var(--bg-tint);
+      color: var(--teal-dark);
+      border: 1px solid var(--teal-line);
+      margin-bottom: 0.45rem;
+    }
+
+    .faq-item.mode-plus-item .faq-tag {
+      background: var(--plus-soft);
+      color: var(--plus);
+      border-color: var(--plus-line);
+    }
+
+    .faq-text {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+    }
+
+    /* 7. FOOTER */
+    .footer-card {
+      background: var(--teal-deep);
+      color: #e2efed;
+      border: 0;
+    }
+
+    .footer-card .section-title {
+      color: #ffffff;
+      font-size: 1.25rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-bottom: 1.35rem;
+    }
+
+    @media (max-width: 780px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .footer-tile {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+    }
+
+    .footer-picto-row {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: 0.45rem;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #99f6e4;
+    }
+
+    .footer-tile p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: #d6e7e4;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: #a9c7c3;
+    }
+
+    .icon-sm {
+      width: 16px;
+      height: 16px;
+      vertical-align: -3px;
+      flex-shrink: 0;
+    }
+
+    #gauge-needle {
+      transform-origin: 70px 64px;
+      transition: transform 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#contenu-notice" class="skip-link">Aller directement à la notice</a>
+
+  <!-- Bandeau parodique fixe -->
+  <div class="parody-banner" role="region" aria-label="Avertissement parodique">
+    <div class="parody-banner-inner">
+      <span class="parody-pill">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+          <line x1="12" y1="9" x2="12" y2="13"/>
+          <line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+        2nd Degré
+      </span>
+      <span>PARODIE / BLAGUE ENTRE AMIS — Aucun service réel, aucune réservation active, aucune collecte de données.</span>
+    </div>
+  </div>
+
+  <!-- Navigation en pilules + lien vers V1 -->
+  <nav class="nav-ribbon" aria-label="Rubriques de la notice">
+    <div class="nav-ribbon-inner">
+      <div class="nav-links">
+        <a href="#en-tete">1. Identification</a>
+        <a href="#posologie">2. Schémas &amp; Soins</a>
+        <a href="#preuves-cliniques">3. Graphique &amp; Preuves</a>
+        <a href="#rendez-vous">4. RDV</a>
+        <a href="#recrutement">5. Organigramme</a>
+        <a href="#faq">6. FAQ</a>
+        <a href="#mentions">7. Mentions</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="contenu-notice" class="shell">
+
+    <!-- 1. EN-TÊTE MONOGRAPHIE ILLUSTRÉE -->
+    <header id="en-tete" class="card-section hero-card" aria-labelledby="titre-clinique">
+      <div class="hero-meta-bar">
+        <div class="meta-tags">
+          <span class="meta-chip">LOT : CSP-2026-PALP-069</span>
+          <span class="meta-chip">AMM FICTIVE : 34009 690 221 8</span>
+          <span class="meta-chip">ÉDITION : MONOGRAPHIE ILLUSTRÉE</span>
+        </div>
+        <span class="meta-chip meta-chip--danger">Usage externe uniquement</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <p class="hero-super">Notice d'information de l'utilisatrice — Résumé des Caractéristiques du Praticien</p>
+          <h1 id="titre-clinique" class="hero-title">Clinique du Sacrifice Pectoral — Notice n° 69-BIS</h1>
+          <p class="hero-subtitle">
+            Palpation manuelle d'abnégation, à libération prolongée et prétexte thérapeutique modulable.<br>
+            <em>Praticien masculin unique — Auto-certifié « entièrement dévoué à la cause féminine ».</em>
+          </p>
+          <p style="margin:0; font-family:var(--font-mono); font-size:0.78rem; color:var(--teal-dark); font-weight:700;">
+            Opérateur : 1 praticien (très disponible) &nbsp;•&nbsp; Conventionnement : Aucun (mais motivé) &nbsp;•&nbsp; Voie : Cutanée &amp; Tactile insistante
+          </p>
+        </div>
+
+        <!-- Sceau officiel & schéma de calibration SVG -->
+        <figure class="hero-visual-panel" style="margin:0;">
+          <svg viewBox="0 0 280 200" width="100%" role="img" aria-label="Sceau officiel fictif de la Clinique du Sacrifice Pectoral">
+            <!-- Fond blueprint -->
+            <rect x="0" y="0" width="280" height="200" rx="10" fill="#f0f6f5"/>
+            <g stroke="#cde0dc" stroke-width="1">
+              <line x1="0" y1="50" x2="280" y2="50"/>
+              <line x1="0" y1="100" x2="280" y2="100"/>
+              <line x1="0" y1="150" x2="280" y2="150"/>
+              <line x1="70" y1="0" x2="70" y2="200"/>
+              <line x1="140" y1="0" x2="140" y2="200"/>
+              <line x1="210" y1="0" x2="210" y2="200"/>
+            </g>
+            <!-- Sceau circulaire -->
+            <circle cx="140" cy="96" r="72" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+            <circle cx="140" cy="96" r="64" fill="none" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="4 4"/>
+            <circle cx="140" cy="96" r="44" fill="#eef5f4" stroke="#115e59" stroke-width="1.5"/>
+            <!-- Croix médicale stylisée + mains symboliques abstraites -->
+            <rect x="134" y="72" width="12" height="48" rx="3" fill="#0f766e"/>
+            <rect x="116" y="90" width="48" height="12" rx="3" fill="#0f766e"/>
+            <!-- Arcs d'ondes "abnégation" -->
+            <path d="M104 72 A42 42 0 0 1 176 72" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="3 3"/>
+            <path d="M104 120 A42 42 0 0 0 176 120" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="3 3"/>
+            <!-- Textes de sceau -->
+            <text x="140" y="45" text-anchor="middle" font-family="monospace" font-size="9" font-weight="800" fill="#115e59">VISA D'ABNÉGATION</text>
+            <text x="140" y="153" text-anchor="middle" font-family="monospace" font-size="9" font-weight="800" fill="#c2410c">CLASSE A+ • N° 69-BIS</text>
+            <!-- Ruban bas -->
+            <rect x="44" y="168" width="192" height="22" rx="11" fill="#0b3f3c"/>
+            <text x="140" y="183" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#99f6e4">AUTO-CERTIFIÉ PAR L'INTÉRESSÉ</text>
+          </svg>
+          <figcaption class="hero-visual-caption">Fig. 0 — Tampon réglementaire auto-attribué (valeur juridique : 0 %)</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-regulatory">
+        <strong>Veuillez lire attentivement cette notice avant toute séance.</strong>
+        Fondée sur le célèbre <strong>Protocole d'abnégation</strong>, cette spécialité repose sur un principe simple : le praticien accepte courageusement de masser exclusivement les zones que la médecine classique néglige par excès de sérieux, sans jamais se plaindre de la pénibilité de sa tâche.
+        <div class="hero-pillars">
+          <div class="pillar-card pillar-card--teal">
+            <span class="pillar-label">Principe actif déclaré</span>
+            <strong>Protocole d'abnégation désintéressée</strong> (dosé à 0,2 % de science et 99,8 % d'alibi)
+          </div>
+          <div class="pillar-card pillar-card--warn">
+            <span class="pillar-label">Contre-indication absolue</span>
+            <strong>Contre-indication : la pudeur</strong> (ainsi que les cols roulés épais et le scepticisme critique)
+          </div>
+          <div class="pillar-card pillar-card--amber">
+            <span class="pillar-label">Vigilance opérateur</span>
+            <strong>Effet secondaire : un sourire suspect</strong> chez le praticien dès la 3<sup>e</sup> seconde
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. POSOLOGIE & SCHÉMAS ANATOMIQUES PARODIQUES -->
+    <section id="posologie" class="card-section" aria-labelledby="titre-posologie">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Rubrique 02 — Posologie &amp; Schémas</span>
+          <h2 id="titre-posologie" class="section-title">Posologie &amp; Carte des soins homologués</h2>
+          <p class="section-desc">
+            Périmètre anatomique strictement restreint aux zones pectorales et glutéales. Toute demande portant sur les trapèzes, les cervicales ou les chevilles sera redirigée vers les fesses par souci d'efficacité clinique.
+          </p>
+        </div>
+      </div>
+
+      <div class="protocols-grid">
+        <!-- Protocole Mammaire -->
+        <article class="proto-card">
+          <div class="proto-blueprint">
+            <div class="proto-blueprint-meta">
+              <span>FIG. 1 — CSP-MAM-01</span>
+              <span class="zone-pill">Zone : Seins</span>
+            </div>
+            <!-- Schéma parodique : ondes ascendantes vers cheveux + signal 5G -->
+            <svg class="proto-svg" viewBox="0 0 280 152" role="img" aria-label="Schéma parodique du Protocole Mammaire montrant des ondes vers les cheveux et une barre 5G">
+              <!-- Ondes ascendantes -->
+              <path d="M90 112 Q115 70 112 36" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 3"/>
+              <path d="M138 112 Q118 68 122 36" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 3"/>
+              <!-- Flèches vers bulbe capillaire -->
+              <polygon points="112,30 107,40 117,40" fill="#0f766e"/>
+              <polygon points="122,30 117,40 127,40" fill="#0f766e"/>
+              <!-- Icône mèche de cheveux brillante -->
+              <circle cx="117" cy="22" r="14" fill="#ffffff" stroke="#115e59" stroke-width="1.8"/>
+              <path d="M108 26 Q117 10 126 26" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M111 28 Q117 16 123 28" fill="none" stroke="#14b8a6" stroke-width="1.6" stroke-linecap="round"/>
+              <!-- Double zone de résonance abstraite -->
+              <circle cx="88" cy="112" r="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+              <circle cx="140" cy="112" r="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+              <circle cx="88" cy="112" r="5" fill="#0b3f3c"/>
+              <circle cx="140" cy="112" r="5" fill="#0b3f3c"/>
+              <text x="114" y="145" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#115e59">INDUCTION CAPILLAIRE</text>
+              <!-- Signal 5G -->
+              <rect x="192" y="42" width="72" height="86" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.6"/>
+              <text x="228" y="60" text-anchor="middle" font-family="monospace" font-size="11" font-weight="800" fill="#0f766e">5G +2</text>
+              <rect x="205" y="98" width="7" height="14" rx="1.5" fill="#0f766e"/>
+              <rect x="216" y="88" width="7" height="24" rx="1.5" fill="#0f766e"/>
+              <rect x="227" y="78" width="7" height="34" rx="1.5" fill="#14b8a6"/>
+              <rect x="238" y="68" width="7" height="44" rx="1.5" fill="#14b8a6"/>
+              <text x="228" y="121" text-anchor="middle" font-family="monospace" font-size="7.5" fill="#5d736f">GAIN SIGNAL</text>
+              <!-- Légende haut -->
+              <text x="18" y="24" font-family="monospace" font-size="8" font-weight="700" fill="#c2410c">POINTES +100%</text>
+              <line x1="88" y1="22" x2="101" y2="22" stroke="#c2410c" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="proto-body">
+            <h3 class="proto-name">Protocole Mammaire</h3>
+            <ul class="proto-list">
+              <li>Stimulation directe de la <strong>pousse des cheveux</strong> par résonance thoraco-crânienne.</li>
+              <li>Restauration immédiate de la <strong>brillance des pointes</strong> et prévention des fourches.</li>
+              <li>Assainissement profond et <strong>propreté de la peau</strong> par lustrage circulaire consciencieux.</li>
+              <li>Amplification notable de la <strong>réception 5G</strong> (gain moyen constaté : +2 barres en intérieur).</li>
+            </ul>
+            <div class="proto-dosage">
+              <strong>Posologie :</strong> 2 applications bimanuelles de 35 minutes (extensibles à 1h15 si les pointes semblent particulièrement rebelles au toucher).
+            </div>
+          </div>
+          <div class="proto-footer">
+            <div class="price-line">
+              <span class="price-label">Tarif fictif</span>
+              <span class="price-value">0,00 € (offert)</span>
+            </div>
+            <div class="devotion-row"><span>Indice de dévouement</span><span>99,9 %</span></div>
+            <div class="devotion-bar" aria-hidden="true"><span style="width:99.9%"></span></div>
+          </div>
+        </article>
+
+        <!-- Protocole Fessier -->
+        <article class="proto-card">
+          <div class="proto-blueprint">
+            <div class="proto-blueprint-meta">
+              <span>FIG. 2 — CSP-GLU-02</span>
+              <span class="zone-pill">Zone : Fesses</span>
+            </div>
+            <!-- Schéma parodique : télépathie fessière vers ampoule plantaire -->
+            <svg class="proto-svg" viewBox="0 0 280 152" role="img" aria-label="Schéma parodique de télépathie fessière entre le quadrant glutéal et le pied">
+              <!-- Zone fessière abstraite -->
+              <rect x="20" y="34" width="90" height="72" rx="34" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+              <line x1="65" y1="38" x2="65" y2="100" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="3 3"/>
+              <circle cx="44" cy="70" r="5" fill="#0b3f3c"/>
+              <circle cx="86" cy="70" r="5" fill="#0b3f3c"/>
+              <text x="65" y="124" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" fill="#115e59">ÉMETTEUR GLUTÉAL</text>
+              <!-- Arc de télépathie -->
+              <path d="M114 66 Q152 38 188 70" fill="none" stroke="#c2410c" stroke-width="2.2" stroke-dasharray="5 4"/>
+              <polygon points="193,74 183,72 189,64" fill="#c2410c"/>
+              <rect x="122" y="28" width="60" height="18" rx="9" fill="#ffedd5" stroke="#fdba74"/>
+              <text x="152" y="40" text-anchor="middle" font-family="monospace" font-size="7.5" font-weight="800" fill="#c2410c">TÉLÉPATHIE</text>
+              <!-- Pied stylisé soulagé -->
+              <g transform="translate(192,48)">
+                <path d="M12 52 C8 38, 12 16, 28 12 C42 8, 52 22, 46 38 C42 48, 36 58, 22 60 C16 61, 14 58, 12 52 Z" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+                <circle cx="29" cy="40" r="6" fill="#fef9c3" stroke="#d97706" stroke-width="1.5"/>
+                <text x="29" y="76" text-anchor="middle" font-family="monospace" font-size="7.8" font-weight="700" fill="#115e59">AMPOULE</text>
+                <text x="29" y="86" text-anchor="middle" font-family="monospace" font-size="7.5" fill="#0f766e">SOULAGÉE</text>
+              </g>
+              <!-- Chaussette barrée -->
+              <text x="150" y="138" text-anchor="middle" font-family="monospace" font-size="7.6" font-weight="700" fill="#5d736f">0 % ODEUR DE CHAUSSETTES</text>
+            </svg>
+          </div>
+          <div class="proto-body">
+            <h3 class="proto-name">Protocole Fessier</h3>
+            <ul class="proto-list">
+              <li>Soulage instantanément les <strong>ampoules plantaires par télépathie fessière</strong> certifiée.</li>
+              <li>Décongestionne les talons fatigués après une soirée en escarpins sans jamais approcher un orteil.</li>
+              <li>Élimine 100 % du risque olfactif lié au retrait des chaussures en fin de journée.</li>
+              <li>Réaligne la voûte plantaire par pétrissage glutéal de haute précision.</li>
+            </ul>
+            <div class="proto-dosage">
+              <strong>Posologie :</strong> 1 séance approfondie après chaque randonnée, séance shopping ou simple traversée du salon pieds nus.
+            </div>
+          </div>
+          <div class="proto-footer">
+            <div class="price-line">
+              <span class="price-label">Tarif fictif</span>
+              <span class="price-value">0,00 € (moral)</span>
+            </div>
+            <div class="devotion-row"><span>Indice de dévouement</span><span>114 %</span></div>
+            <div class="devotion-bar" aria-hidden="true"><span style="width:100%"></span></div>
+          </div>
+        </article>
+
+        <!-- Pack Été / Plage -->
+        <article class="proto-card">
+          <div class="proto-blueprint">
+            <div class="proto-blueprint-meta">
+              <span>FIG. 3 — CSP-UV-03</span>
+              <span class="zone-pill">Seins &amp; Fesses</span>
+            </div>
+            <!-- Schéma parodique : rayons UV déviés par film lipidique + minuterie 18 min -->
+            <svg class="proto-svg" viewBox="0 0 280 152" role="img" aria-label="Schéma parodique du bouclier huile anti-UV et anti-sable avec rappel toutes les 18 minutes">
+              <!-- Soleil -->
+              <circle cx="52" cy="40" r="18" fill="#fef08a" stroke="#d97706" stroke-width="2"/>
+              <g stroke="#d97706" stroke-width="1.8" stroke-linecap="round">
+                <line x1="52" y1="14" x2="52" y2="8"/>
+                <line x1="26" y1="40" x2="20" y2="40"/>
+                <line x1="78" y1="40" x2="84" y2="40"/>
+                <line x1="34" y1="22" x2="29" y2="17"/>
+                <line x1="70" y1="22" x2="75" y2="17"/>
+              </g>
+              <!-- Rayons déviés -->
+              <path d="M68 56 L124 92 L166 56" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="4 3"/>
+              <polygon points="170,52 160,55 166,62" fill="#d97706"/>
+              <!-- Bouclier d'huile -->
+              <path d="M36 106 Q124 78 212 106" fill="none" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+              <path d="M36 116 Q124 88 212 116" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+              <text x="124" y="132" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" fill="#115e59">FILM LIPIDIQUE ANTI-SABLE</text>
+              <!-- Grains de sable déviés -->
+              <circle cx="190" cy="84" r="3" fill="#c2410c"/>
+              <circle cx="200" cy="76" r="2.5" fill="#c2410c"/>
+              <circle cx="212" cy="86" r="3" fill="#c2410c"/>
+              <!-- Badge timer 18 min -->
+              <circle cx="236" cy="48" r="26" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+              <path d="M236 48 L236 30" stroke="#c2410c" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M236 48 L250 52" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"/>
+              <text x="236" y="88" text-anchor="middle" font-family="monospace" font-size="8" font-weight="800" fill="#c2410c">TOUTES LES 18'</text>
+            </svg>
+          </div>
+          <div class="proto-body">
+            <h3 class="proto-name">Pack Été / Plage</h3>
+            <ul class="proto-list">
+              <li><strong>Huilage anti-UV</strong> méticuleux avec contrôle visuel et tactile de chaque millimètre carré.</li>
+              <li>Barrière hydrophobe <strong>anti-sable</strong> nécessitant un étalement lent et extrêmement régulier.</li>
+              <li>Activation du <strong>« bronzage par friction altruiste »</strong> garantissant un hâle homogène sans trace.</li>
+              <li>Inspection post-baignade obligatoire (l'eau de mer annulant tragiquement le travail précédent).</li>
+            </ul>
+            <div class="proto-dosage">
+              <strong>Posologie :</strong> Renouvellement impératif toutes les 18 minutes, même par ciel couvert ou en intérieur climatisé.
+            </div>
+          </div>
+          <div class="proto-footer">
+            <div class="price-line">
+              <span class="price-label">Tarif fictif</span>
+              <span class="price-value">1 verre frais</span>
+            </div>
+            <div class="devotion-row"><span>Indice de dévouement</span><span>138 %</span></div>
+            <div class="devotion-bar" aria-hidden="true"><span style="width:100%"></span></div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Options complémentaires -->
+      <div class="options-wrap" aria-labelledby="titre-options">
+        <h3 id="titre-options" class="options-title">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+          Adjuvants &amp; Options de finition (Sur prescription du praticien)
+        </h3>
+        <div class="options-grid">
+          <div class="opt-card">
+            <div class="opt-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="38" height="38">
+                <rect x="7" y="12" width="26" height="18" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+                <line x1="12" y1="18" x2="28" y2="18" stroke="#0f766e" stroke-width="1.5"/>
+                <line x1="12" y1="23" x2="24" y2="23" stroke="#0f766e" stroke-width="1.5"/>
+                <path d="M31 6 L33 10 L37 11 L33 12 L31 16 L29 12 L25 11 L29 10 Z" fill="#d97706"/>
+              </svg>
+            </div>
+            <div>
+              <div class="opt-head">
+                <span class="opt-name">Option « Coup de chiffon »</span>
+                <span class="opt-price">Supplément : 0,00 €</span>
+              </div>
+              <p class="opt-desc">
+                Lustrage final microfibre à pression douce pour éliminer le surplus d'huile fictive et vérifier que les courbes traitées reflètent correctement la lumière ambiante. Le praticien fournit le chiffon et sa pleine concentration.
+              </p>
+              <span class="opt-meta">Indice de dévouement : 105 % • Durée : aussi longtemps qu'il reste une goutte</span>
+            </div>
+          </div>
+
+          <div class="opt-card">
+            <div class="opt-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="38" height="38">
+                <path d="M12 24 C7 24, 6 16, 12 16 C16 16, 18 24, 24 24 C30 24, 34 24, 34 20 C34 16, 29 16, 25 20 C21 24, 17 24, 12 24 Z" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+                <circle cx="20" cy="11" r="4" fill="#ffedd5" stroke="#c2410c" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <div>
+              <div class="opt-head">
+                <span class="opt-name">Option « Abonnement annuel de soutien moral »</span>
+                <span class="opt-price">Forfait : Gratuit à vie</span>
+              </div>
+              <p class="opt-desc">
+                Accès prioritaire 7j/7 aux protocoles Mammaire et Fessier en cas de journée pénible, de réunion interminable ou de simple doute capillaire. Inclut des encouragements verbaux très convaincus pendant toute la palpation.
+              </p>
+              <span class="opt-meta">Indice de dévouement : 200 % • Engagement : résiliable uniquement par la patiente</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. GRAPHIQUE + TABLEAU CLINIQUE FICTIF -->
+    <section id="preuves-cliniques" class="card-section" aria-labelledby="titre-tableau">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Rubrique 03 — Données &amp; Graphique Clinique</span>
+          <h2 id="titre-tableau" class="section-title">Tableau de correspondance clinique &amp; indice de mauvaise foi</h2>
+          <p class="section-desc">
+            Synthèse issue de l'Observatoire Indépendant du Salon du Praticien (cohorte n = 1 praticien juge et partie, marge d'erreur assumée).
+          </p>
+        </div>
+      </div>
+
+      <!-- Diagramme à barres SVG comparant les taux de mauvaise foi -->
+      <div class="chart-panel">
+        <p class="chart-panel-title">Fig. 4 — Histogramme comparatif du taux de mauvaise foi (%) par symptôme inventé</p>
+        <p class="chart-panel-sub">La ligne pointillée orange indique le seuil thérapeutique légal maximal (100 %). Les protocoles les plus ambitieux le dépassent allègrement.</p>
+        <svg class="chart-svg" viewBox="0 0 760 210" role="img" aria-label="Graphique à barres horizontales du pourcentage de mauvaise foi par symptôme inventé">
+          <!-- Grille -->
+          <g stroke="#dce6e3" stroke-width="1">
+            <line x1="210" y1="18" x2="210" y2="178"/>
+            <line x1="305" y1="18" x2="305" y2="178"/>
+            <line x1="400" y1="18" x2="400" y2="178"/>
+            <line x1="495" y1="18" x2="495" y2="178"/>
+            <line x1="590" y1="18" x2="590" y2="178"/>
+          </g>
+          <!-- Échelle X : 0% -> 210, 100% -> 590 (3.8 px par %) -->
+          <!-- Seuil 100% -->
+          <line x1="590" y1="10" x2="590" y2="180" stroke="#c2410c" stroke-width="2" stroke-dasharray="5 4"/>
+          <text x="590" y="198" text-anchor="middle" font-family="monospace" font-size="10" font-weight="800" fill="#c2410c">SEUIL 100 %</text>
+          <text x="210" y="198" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#5d736f">0 %</text>
+          <text x="400" y="198" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#5d736f">50 %</text>
+
+          <!-- Barre 1 : 97.4% -> 370px -->
+          <text x="198" y="38" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#172321">Pointes fourchues</text>
+          <rect x="210" y="24" width="370" height="20" rx="4" fill="#0f766e"/>
+          <text x="586" y="38" font-family="monospace" font-size="10.5" font-weight="800" fill="#0f766e">97,4 %</text>
+
+          <!-- Barre 2 : 100.0% -> 380px -->
+          <text x="198" y="70" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#172321">Réception 5G instable</text>
+          <rect x="210" y="56" width="380" height="20" rx="4" fill="#0f766e"/>
+          <text x="598" y="70" font-family="monospace" font-size="10.5" font-weight="800" fill="#c2410c">100,0 %</text>
+
+          <!-- Barre 3 : 98.8% -> 375px -->
+          <text x="198" y="102" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#172321">Ampoule au petit orteil</text>
+          <rect x="210" y="88" width="375" height="20" rx="4" fill="#0f766e"/>
+          <text x="592" y="102" font-family="monospace" font-size="10.5" font-weight="800" fill="#0f766e">98,8 %</text>
+
+          <!-- Barre 4 : 112.5% -> 427.5px -->
+          <text x="198" y="134" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#172321">Grain de sable sous parasol</text>
+          <rect x="210" y="120" width="428" height="20" rx="4" fill="#d97706"/>
+          <text x="646" y="134" font-family="monospace" font-size="10.5" font-weight="800" fill="#c2410c">112,5 %</text>
+
+          <!-- Barre 5 : 124.0% -> 471px -->
+          <text x="198" y="166" text-anchor="end" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#172321">Soupir du mardi soir</text>
+          <rect x="210" y="152" width="471" height="20" rx="4" fill="#c2410c"/>
+          <text x="689" y="166" font-family="monospace" font-size="10.5" font-weight="800" fill="#c2410c">124,0 %</text>
+        </svg>
+      </div>
+
+      <div class="table-scroll">
+        <table class="clinical-table">
+          <thead>
+            <tr>
+              <th scope="col">Symptôme inventé</th>
+              <th scope="col">Zone traitée</th>
+              <th scope="col">Justification du praticien</th>
+              <th scope="col">Mauvaise foi (%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Pointes fourchues &amp; perte de volume capillaire</td>
+              <td>Seins (bilatéral)</td>
+              <td>« Le bulbe pileux dépend directement de la souplesse pectorale. Arrêter maintenant compromettrait votre brushing de samedi. »</td>
+              <td><span class="score-pill">97,4 %</span></td>
+            </tr>
+            <tr>
+              <td>Réception 5G instable dans l'appartement</td>
+              <td>Seins (orientation Nord-Sud)</td>
+              <td>« Un rééquilibrage manuel des ondes thoraciques permet de capter la fibre sans changer d'opérateur télécom. »</td>
+              <td><span class="score-pill score-pill--max">100,0 %</span></td>
+            </tr>
+            <tr>
+              <td>Ampoule au petit orteil gauche après marche</td>
+              <td>Fesses (quadrant supérieur &amp; médian)</td>
+              <td>« Toucher le pied aggraverait l'inflammation. La télépathie fessière contourne la chaussette et agit à la source nerveuse. »</td>
+              <td><span class="score-pill">98,8 %</span></td>
+            </tr>
+            <tr>
+              <td>Risque de grain de sable isolé sous le parasol</td>
+              <td>Seins &amp; Fesses (intégral)</td>
+              <td>« La moindre zone sèche crée une brèche UV critique. Je dois revérifier la viscosité de l'huile à mains nues par pure éthique. »</td>
+              <td><span class="score-pill score-pill--max">112,5 %</span></td>
+            </tr>
+            <tr>
+              <td>Léger soupir de fatigue un mardi soir</td>
+              <td>Fesses + Option Coup de chiffon</td>
+              <td>« Signe précoce de décompensation morale aiguë : la déontologie m'impose d'intervenir avant même que vous ne le demandiez. »</td>
+              <td><span class="score-pill score-pill--max">124,0 %</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">
+        * Méthodologie : étude réalisée en simple aveugle (le praticien garde les yeux grands ouverts par souci de précision diagnostique).
+      </p>
+    </section>
+
+    <!-- 4. PRISE DE RENDEZ-VOUS + MINI CALENDRIER ABSURDE -->
+    <section id="rendez-vous" class="card-section" aria-labelledby="titre-rdv">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Rubrique 04 — Planification Ambulatoire</span>
+          <h2 id="titre-rdv" class="section-title">Module de prise de rendez-vous (Simulateur d'indisponibilité)</h2>
+          <p class="section-desc">
+            Sélectionnez un créneau réglementaire ci-dessous. Conformément au protocole parodique, aucune donnée ne quitte votre navigateur.
+          </p>
+        </div>
+      </div>
+
+      <div class="split-layout">
+        <figure class="illustration-box" style="margin:0;">
+          <svg viewBox="0 0 260 190" width="100%" role="img" aria-label="Page de calendrier absurde indiquant le 30 février à 03h14 avec un tampon refusé">
+            <rect x="20" y="16" width="220" height="156" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+            <rect x="20" y="16" width="220" height="40" rx="12" fill="#0f766e"/>
+            <rect x="20" y="42" width="220" height="14" fill="#0f766e"/>
+            <circle cx="64" cy="16" r="6" fill="#f4f1ea" stroke="#115e59" stroke-width="2"/>
+            <circle cx="196" cy="16" r="6" fill="#f4f1ea" stroke="#115e59" stroke-width="2"/>
+            <text x="130" y="42" text-anchor="middle" font-family="monospace" font-size="14" font-weight="800" fill="#ffffff">FÉVRIER (ALTERNATIF)</text>
+            <text x="130" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#172321">30</text>
+            <text x="130" y="138" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#5d736f">GARDE DE 03h14</text>
+            <!-- Tampon refusé incliné -->
+            <g transform="rotate(-14 130 112)">
+              <rect x="48" y="92" width="164" height="32" rx="4" fill="rgba(254,242,238,0.88)" stroke="#c2410c" stroke-width="2.5"/>
+              <text x="130" y="113" text-anchor="middle" font-family="monospace" font-size="13" font-weight="800" fill="#c2410c">NON DISPONIBLE</text>
+            </g>
+          </svg>
+          <figcaption>Fig. 5 — Agenda officiel synchronisé sur une année imaginaire</figcaption>
+        </figure>
+
+        <form id="rdv-form" class="form-panel" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="rdv-creneau">Créneau horaire homologué</label>
+              <select id="rdv-creneau" name="creneau" class="input-ctrl">
+                <option value="30-fev">30 février — 03h14 (garde de nuit capillaire)</option>
+                <option value="31-avr">31 avril — 25h61 (urgence ampoules plantaires)</option>
+                <option value="15-aout">15 août — Entre deux marées, serviette n° 69-BIS</option>
+                <option value="32-juil">Dimanche 32 juillet — À la première baisse de réseau 5G</option>
+                <option value="maintenant">Il y a 4 minutes (le praticien a déjà chauffé l'huile)</option>
+              </select>
+              <span class="field-hint">Créneaux synchronisés sur le calendrier grégorien alternatif.</span>
+            </div>
+
+            <div class="field">
+              <label for="rdv-protocole">Protocole envisagé</label>
+              <select id="rdv-protocole" name="protocole" class="input-ctrl">
+                <option value="mammaire">Protocole Mammaire (Cheveux, Pointes, Peau &amp; 5G)</option>
+                <option value="fessier">Protocole Fessier (Télépathie anti-ampoules plantaires)</option>
+                <option value="plage">Pack Été / Plage + Option Coup de chiffon</option>
+                <option value="abonnement">Abonnement annuel de soutien moral intensif</option>
+              </select>
+              <span class="field-hint">Modifiable unilatéralement par le praticien en cours de séance.</span>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="submit" class="btn-primary">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+              Vérifier la disponibilité clinique
+            </button>
+            <span class="local-badge">Traitement 100 % local • Aucun envoi réseau</span>
+          </div>
+
+          <div id="rdv-feedback" class="feedback-box" role="status" aria-live="polite">
+            <div class="feedback-title">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="15" y1="9" x2="9" y2="15"/>
+                <line x1="9" y1="9" x2="15" y2="15"/>
+              </svg>
+              NOTIFICATION DE REFUS ADMINISTRATIF — CODE ERR-69-BIS
+            </div>
+            <p id="rdv-feedback-text" style="margin:0;"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5. VENEZ TRAVAILLER AVEC MOI + ORGANIGRAMME SVG -->
+    <section id="recrutement" class="card-section" aria-labelledby="titre-recrutement">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Rubrique 05 — Ressources Humaines &amp; Organigramme</span>
+          <h2 id="titre-recrutement" class="section-title">Venez travailler avec moi (Recrutement d'assistant(e)s bénévoles)</h2>
+          <p class="section-desc">
+            Face à l'ampleur imaginaire de la demande, la Clinique du Sacrifice Pectoral ouvre théoriquement des postes d'assistant(e)s bénévoles — tout en veillant jalousement à ce que personne d'autre ne touche à rien.
+          </p>
+        </div>
+      </div>
+
+      <!-- Organigramme parodique SVG -->
+      <div class="org-wrap">
+        <svg viewBox="0 0 740 164" width="100%" role="img" aria-label="Organigramme fictif où le même praticien occupe tous les postes sauf la salle d'attente">
+          <!-- Niveau 1 -->
+          <rect x="260" y="10" width="220" height="44" rx="8" fill="#0b3f3c"/>
+          <text x="370" y="29" text-anchor="middle" font-family="monospace" font-size="10" font-weight="800" fill="#99f6e4">DIRECTION &amp; COMITÉ D'ÉTHIQUE</text>
+          <text x="370" y="45" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">Le Praticien (tout seul)</text>
+
+          <!-- Liaisons -->
+          <g stroke="#0f766e" stroke-width="2" fill="none">
+            <line x1="370" y1="54" x2="370" y2="76"/>
+            <line x1="120" y1="76" x2="620" y2="76"/>
+            <line x1="120" y1="76" x2="120" y2="96"/>
+            <line x1="370" y1="76" x2="370" y2="96"/>
+            <line x1="620" y1="76" x2="620" y2="96"/>
+          </g>
+
+          <!-- Niveau 2 -->
+          <rect x="20" y="96" width="200" height="54" rx="8" fill="#eef5f4" stroke="#0f766e" stroke-width="1.6"/>
+          <text x="120" y="118" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="800" fill="#115e59">SALLE DE SOIN</text>
+          <text x="120" y="136" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#172321">Le Praticien (accès exclusif)</text>
+
+          <rect x="270" y="96" width="200" height="54" rx="8" fill="#eef5f4" stroke="#0f766e" stroke-width="1.6"/>
+          <text x="370" y="118" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="800" fill="#115e59">VALIDATION CLINIQUE</text>
+          <text x="370" y="136" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#172321">Toujours le Praticien</text>
+
+          <rect x="520" y="96" width="200" height="54" rx="8" fill="#fef2ee" stroke="#c2410c" stroke-width="1.6" stroke-dasharray="4 3"/>
+          <text x="620" y="118" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="800" fill="#c2410c">BÉNÉVOLES (COULOIR)</text>
+          <text x="620" y="136" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#7c2d12">Chiffon &amp; huile uniquement</text>
+        </svg>
+        <div class="org-caption">Fig. 6 — Organigramme officiel (taux de délégation : 0,00 %)</div>
+      </div>
+
+      <div class="jobs-strip">
+        <div class="job-tile">
+          <strong>Poste A — Préchauffage du flacon</strong>
+          Maintenir l'huile d'été à 36,8 °C exacts dans le couloir, sans jamais entrer en salle de soin.
+        </div>
+        <div class="job-tile">
+          <strong>Poste B — Diversion des conjoints</strong>
+          Exposer pendant 45 minutes des graphiques incompréhensibles sur la télépathie fessière en salle d'attente.
+        </div>
+        <div class="job-tile">
+          <strong>Poste C — Pliage du chiffon</strong>
+          Repasser le linge de l'option « Coup de chiffon » avec reconnaissance et zéro rémunération.
+        </div>
+      </div>
+
+      <form id="job-form" class="form-panel" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="job-nom">Pseudonyme ou prénom fictif</label>
+            <input type="text" id="job-nom" name="nom" class="input-ctrl" placeholder="Ex. : Stagiaire Trop Naïf" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="job-poste">Affectation bénévole souhaitée</label>
+            <select id="job-poste" name="poste" class="input-ctrl">
+              <option value="palpation">Assistant(e) de palpation directe (tentative audacieuse)</option>
+              <option value="huile">Sommelier(ère) en huile solaire anti-sable</option>
+              <option value="diversion">Chargé(e) de diversion des conjoints suspicieux</option>
+              <option value="chiffon">Responsable logistique du « Coup de chiffon »</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="job-motivation">Lettre d'abnégation (facultative, non lue et non enregistrée)</label>
+            <textarea id="job-motivation" name="motivation" class="input-ctrl" placeholder="Décrivez en quelques mots votre capacité à garder un visage sérieux devant nos études cliniques..."></textarea>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="submit" class="btn-primary btn-outline">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <line x1="19" y1="8" x2="19" y2="14"/>
+              <line x1="22" y1="11" x2="16" y2="11"/>
+            </svg>
+            Déposer ma candidature bénévole
+          </button>
+          <span class="local-badge">Formulaire factice • Refus garanti instantanément</span>
+        </div>
+
+        <div id="job-feedback" class="feedback-box" role="status" aria-live="polite">
+          <div class="feedback-title">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            DÉCISION DU COMITÉ DE DIRECTION (COMPOSÉ DU PRATICIEN SEUL)
+          </div>
+          <p id="job-feedback-text" style="margin:0;"></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- 6. FAQ INTERACTIVE + JAUGE DE SINCÉRITÉ -->
+    <section id="faq" class="card-section" aria-labelledby="titre-faq">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Rubrique 06 — Informations Médicales &amp; Transparence</span>
+          <h2 id="titre-faq" class="section-title">Foire Aux Questions Cliniques</h2>
+          <p class="section-desc">
+            Consultez les réponses officielles de la brochure ou activez le décodeur de sincérité du praticien.
+          </p>
+        </div>
+      </div>
+
+      <div id="faq-toolbar" class="faq-controls">
+        <div aria-live="polite">
+          <span id="faq-mode-badge" class="mode-badge">Niveau de lecture actuel : Brochure médicale sérieuse</span>
+          <span id="faq-mode-caption" class="mode-caption">Terminologie pseudo-scientifique conforme au Protocole d'abnégation.</span>
+        </div>
+
+        <!-- Jauge SVG dynamique -->
+        <div class="sincerity-gauge" aria-hidden="true">
+          <svg viewBox="0 0 140 76" width="136" height="74">
+            <path d="M18 64 A52 52 0 0 1 122 64" fill="none" stroke="#dbe5e2" stroke-width="10" stroke-linecap="round"/>
+            <path d="M18 64 A52 52 0 0 1 70 12" fill="none" stroke="#0f766e" stroke-width="10" stroke-linecap="round"/>
+            <path d="M70 12 A52 52 0 0 1 122 64" fill="none" stroke="#9f1239" stroke-width="10" stroke-linecap="round"/>
+            <g id="gauge-needle" style="transform: rotate(-55deg);">
+              <line x1="70" y1="64" x2="70" y2="20" stroke="#172321" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <circle cx="70" cy="64" r="6" fill="#172321"/>
+          </svg>
+          <span id="gauge-text" class="gauge-label">Alibi : 100 %</span>
+        </div>
+
+        <button type="button" id="toggle-badfaith-btn" class="btn-toggle" aria-pressed="false">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+          <span id="toggle-badfaith-label">Activer le mode Mauvaise Foi +</span>
+        </button>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-ans-1" id="faq-btn-1">
+            <span>Est-ce vraiment prouvé que le massage des seins fait pousser les cheveux ?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="faq-ans-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1">
+            <span class="faq-tag">Réponse officielle</span>
+            <p class="faq-text"
+               data-normal="Oui, par induction capillaire ascendante. Les études internes (menées sur un panel d'un seul praticien, très motivé) montrent une corrélation troublante entre l'insistance manuelle et l'espoir de pointes moins fourchues."
+               data-plus="Je fais ça pour vos cheveux, vraiment. Si je reste 45 minutes au lieu de 10, c'est purement par rigueur scientifique. Ne regardez pas mon sourire.">Oui, par induction capillaire ascendante. Les études internes (menées sur un panel d'un seul praticien, très motivé) montrent une corrélation troublante entre l'insistance manuelle et l'espoir de pointes moins fourchues.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-ans-2" id="faq-btn-2">
+            <span>Pourquoi remplacer le massage des pieds par un massage des fesses ?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="faq-ans-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2">
+            <span class="faq-tag">Réponse officielle</span>
+            <p class="faq-text"
+               data-normal="Par compensation gravitaire. Selon notre Comité Imaginaire, l'orteil écoute ce que la fesse décide : un protocole glutéal rigoureux soulage les ampoules plantaires sans avoir à affronter l'odeur des chaussettes."
+               data-plus="Masser des pieds, n'importe qui peut le faire. Se sacrifier sur le fessier pour sauver votre voûte plantaire, voilà le vrai courage médical.">Par compensation gravitaire. Selon notre Comité Imaginaire, l'orteil écoute ce que la fesse décide : un protocole glutéal rigoureux soulage les ampoules plantaires sans avoir à affronter l'odeur des chaussettes.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-ans-3" id="faq-btn-3">
+            <span>L'huilage d'été sur la plage a-t-il un vrai intérêt médical ?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="faq-ans-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3">
+            <span class="faq-tag">Réponse officielle</span>
+            <p class="faq-text"
+               data-normal="Bien sûr : il assure la lubrification anti-sable et la réfraction solaire altruiste. Le praticien s'engage à vérifier personnellement l'épaisseur du film lipidique, quitte à devoir recommencer trois fois par heure."
+               data-plus="C'est une question de santé publique estivale. Si j'insiste sur l'uniformité de l'huile, c'est pour éviter le coup de soleil localisé. Mon dévouement me perdra.">Bien sûr : il assure la lubrification anti-sable et la réfraction solaire altruiste. Le praticien s'engage à vérifier personnellement l'épaisseur du film lipidique, quitte à devoir recommencer trois fois par heure.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-ans-4" id="faq-btn-4">
+            <span>Puis-je venir accompagnée de mon conjoint ?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="faq-ans-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4">
+            <span class="faq-tag">Réponse officielle</span>
+            <p class="faq-text"
+               data-normal="Déconseillé : la présence d'un tiers provoque des interférences de diagnostic et fait chuter l'indice de mauvaise foi en dessous du seuil thérapeutique."
+               data-plus="Ce n'est pas que je craigne les témoins, mais votre conjoint risquerait de ne pas comprendre la subtilité de mon abnégation clinique.">Déconseillé : la présence d'un tiers provoque des interférences de diagnostic et fait chuter l'indice de mauvaise foi en dessous du seuil thérapeutique.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-ans-5" id="faq-btn-5">
+            <span>Quels sont les effets secondaires observés après l'application du protocole ?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="faq-ans-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5">
+            <span class="faq-tag">Réponse officielle</span>
+            <p class="faq-text"
+               data-normal="Fréquence très élevée (≥ 9 patientes sur 10) : déclenchement d'un fou rire incontrôlable dès la lecture de la posologie, suivi d'une suspicion légitime face à l'air solennel de l'opérateur. Chez le praticien : apparition systématique d'un sourire suspect."
+               data-plus="Au mieux, un grand fou rire ; au pire, une suspicion légitime immédiate sur mes diplômes imaginaires. Mais tant que ça fait rire, le traitement fonctionne comme prévu.">Fréquence très élevée (≥ 9 patientes sur 10) : déclenchement d'un fou rire incontrôlable dès la lecture de la posologie, suivi d'une suspicion légitime face à l'air solennel de l'opérateur. Chez le praticien : apparition systématique d'un sourire suspect.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PIED DE PAGE MENTIONS DE NOTICE -->
+    <footer id="mentions" class="card-section footer-card">
+      <h2 class="section-title">Rubrique 07 — Mentions légales de fin de notice &amp; Précautions de conservation</h2>
+
+      <div class="footer-grid">
+        <div class="footer-tile">
+          <div class="footer-picto-row">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+            </svg>
+            Conditions de conservation
+          </div>
+          <p>
+            À conserver à température ambiante (18 °C – 26 °C, ou jusqu'à 35 °C sur serviette de plage homologuée), à l'abri du premier degré, des courants d'air froid et hors de portée des vrais ordres professionnels de santé.
+          </p>
+        </div>
+
+        <div class="footer-tile">
+          <div class="footer-picto-row">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+              <line x1="9" y1="9" x2="9.01" y2="9"/>
+              <line x1="15" y1="9" x2="15.01" y2="9"/>
+            </svg>
+            Nature strictement parodique
+          </div>
+          <p>
+            Cette page est un canular humoristique au 2<sup>nd</sup> degré créé entre amis. La « Clinique du Sacrifice Pectoral » n'existe pas, aucun acte médical ou esthétique n'est proposé, et aucune réservation n'est possible.
+          </p>
+        </div>
+
+        <div class="footer-tile">
+          <div class="footer-picto-row">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            Confidentialité &amp; Sobriété
+          </div>
+          <p>
+            Fichier HTML statique autonome : <strong>zéro backend, zéro cookie, zéro tracking, zéro base de données</strong>. Rien n'est stocké ni transmis lorsque vous cliquez sur les formulaires.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>NOTICE N° 69-BIS • LOT CSP-2026-PALP-069 • NE PAS AVALER (USAGE HUMORISTIQUE EXTERNE)</span>
+        <span>La dernière date à laquelle cette notice a été révisée est : 30 février (année bissextile imaginaire).</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var rdvForm = document.getElementById("rdv-form");
+      var rdvCreneau = document.getElementById("rdv-creneau");
+      var rdvProtocole = document.getElementById("rdv-protocole");
+      var rdvFeedback = document.getElementById("rdv-feedback");
+      var rdvFeedbackText = document.getElementById("rdv-feedback-text");
+
+      var rdvRefusals = {
+        "30-fev": "Créneau du 30 février à 03h14 refusé : le praticien est déjà réquisitionné en urgence pour recalibrer la réception 5G d'une patiente imaginaire (et février refuse obstinément d'aller jusqu'au 30).",
+        "31-avr": "Réservation impossible le 31 avril : le Comité Imaginaire a confisqué l'agenda après avoir constaté un taux de mauvaise foi supérieur à la limite légale autorisée.",
+        "15-aout": "Créneau plage indisponible : le praticien s'entraîne actuellement au « bronzage par friction altruiste » sur un ballon de plage afin de perfectionner son coup de poignet.",
+        "32-juil": "Demande rejetée : le 32 juillet est férié à la Clinique pour cause d'inventaire annuel des chiffons microfibres.",
+        "maintenant": "Alerte de sécurité clinique : réservation annulée car un fou rire a été détecté de votre côté de l'écran, ce qui annule l'alibi scientifique du praticien."
+      };
+
+      var protocoleNotes = {
+        "mammaire": " (Note : vos pointes de cheveux devront patienter avec un après-shampoing classique.)",
+        "fessier": " (Note : pour vos ampoules aux pieds, un pansement en pharmacie reste hélas plus fiable que la télépathie fessière.)",
+        "plage": " (Note : prévoyez votre propre crème solaire indice 50, c'est nettement plus prudent.)",
+        "abonnement": " (Note : le soutien moral entre amis autour d'un apéro reste disponible gratuitement sans ordonnance.)"
+      };
+
+      if (rdvForm) {
+        rdvForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          var message = (rdvRefusals[rdvCreneau.value] || rdvRefusals["30-fev"]) + (protocoleNotes[rdvProtocole.value] || "");
+          rdvFeedbackText.textContent = message;
+          rdvFeedback.classList.remove("is-visible");
+          void rdvFeedback.offsetWidth;
+          rdvFeedback.classList.add("is-visible");
+        });
+      }
+
+      var jobForm = document.getElementById("job-form");
+      var jobNom = document.getElementById("job-nom");
+      var jobPoste = document.getElementById("job-poste");
+      var jobFeedback = document.getElementById("job-feedback");
+      var jobFeedbackText = document.getElementById("job-feedback-text");
+
+      var jobRefusals = {
+        "palpation": "Candidature rejetée à l'unanimité (1 voix contre 0) : vous pensiez vraiment que le praticien allait déléguer la palpation ? Son sens aigu du sacrifice lui interdit formellement de laisser quelqu'un d'autre se dévouer à sa place.",
+        "huile": "Dossier refusé : le dosage de l'huile anti-sable relève du secret médical absolu. Un seul millilitre de trop et l'excuse d'une deuxième couche disparaîtrait.",
+        "diversion": "Recrutement suspendu : après réflexion, embaucher quelqu'un pour distraire les conjoints paraîtrait encore plus louche que la Notice n° 69-BIS elle-même.",
+        "chiffon": "Candidature recalée : l'option « Coup de chiffon » exige 14 années d'études auto-inventées. Le praticien préfère assumer seul cette lourde responsabilité."
+      };
+
+      if (jobForm) {
+        jobForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          var rawName = jobNom.value.trim() ? jobNom.value.trim() : "Candidat(e) anonyme";
+          jobFeedbackText.textContent = "Accusé de non-réception pour « " + rawName + " » — " + (jobRefusals[jobPoste.value] || jobRefusals["palpation"]) + " (Aucune donnée n'a été envoyée.)";
+          jobFeedback.classList.remove("is-visible");
+          void jobFeedback.offsetWidth;
+          jobFeedback.classList.add("is-visible");
+        });
+      }
+
+      var faqButtons = document.querySelectorAll(".faq-btn");
+      faqButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var expanded = btn.getAttribute("aria-expanded") === "true";
+          var panel = document.getElementById(btn.getAttribute("aria-controls"));
+          btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+          if (panel) panel.hidden = expanded;
+        });
+      });
+
+      var toggleBtn = document.getElementById("toggle-badfaith-btn");
+      var toggleLabel = document.getElementById("toggle-badfaith-label");
+      var faqToolbar = document.getElementById("faq-toolbar");
+      var faqModeBadge = document.getElementById("faq-mode-badge");
+      var faqModeCaption = document.getElementById("faq-mode-caption");
+      var faqItems = document.querySelectorAll(".faq-item");
+      var faqAnswers = document.querySelectorAll(".faq-text[data-normal][data-plus]");
+      var faqTags = document.querySelectorAll(".faq-tag");
+      var gaugeNeedle = document.getElementById("gauge-needle");
+      var gaugeText = document.getElementById("gauge-text");
+      var isPlusMode = false;
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", function () {
+          isPlusMode = !isPlusMode;
+          toggleBtn.setAttribute("aria-pressed", isPlusMode ? "true" : "false");
+
+          if (isPlusMode) {
+            toggleLabel.textContent = "Revenir au mode brochure sérieuse";
+            faqToolbar.classList.add("mode-plus-active");
+            faqModeBadge.textContent = "Niveau de lecture actuel : Mode Mauvaise Foi + (Alibi désactivé)";
+            faqModeCaption.textContent = "Traduction simultanée de ce que pense réellement le praticien derrière son air grave.";
+            if (gaugeNeedle) gaugeNeedle.style.transform = "rotate(62deg)";
+            if (gaugeText) gaugeText.textContent = "Sourire suspect : 100 %";
+          } else {
+            toggleLabel.textContent = "Activer le mode Mauvaise Foi +";
+            faqToolbar.classList.remove("mode-plus-active");
+            faqModeBadge.textContent = "Niveau de lecture actuel : Brochure médicale sérieuse";
+            faqModeCaption.textContent = "Terminologie pseudo-scientifique conforme au Protocole d'abnégation.";
+            if (gaugeNeedle) gaugeNeedle.style.transform = "rotate(-55deg)";
+            if (gaugeText) gaugeText.textContent = "Alibi : 100 %";
+          }
+
+          faqButtons.forEach(function (btn) {
+            var panel = document.getElementById(btn.getAttribute("aria-controls"));
+            if (panel && panel.hidden) {
+              btn.setAttribute("aria-expanded", "true");
+              panel.hidden = false;
+            }
+          });
+
+          faqItems.forEach(function (item) {
+            item.classList.toggle("mode-plus-item", isPlusMode);
+          });
+
+          faqTags.forEach(function (tag) {
+            tag.textContent = isPlusMode ? "Aveu en Mauvaise Foi +" : "Réponse officielle";
+          });
+
+          faqAnswers.forEach(function (el) {
+            el.textContent = el.getAttribute(isPlusMode ? "data-plus" : "data-normal");
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
