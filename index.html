@@ -95,46 +95,6 @@
       outline-offset: 2px;
     }
 
-    /* Bandeau parodique fixe */
-    .parody-banner {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      background: linear-gradient(90deg, var(--teal-deep) 0%, #134e4a 55%, var(--teal-deep) 100%);
-      color: #f8fafc;
-      padding: 0.65rem 1rem;
-      border-bottom: 3px solid #f59e0b;
-      box-shadow: 0 4px 14px rgba(11, 63, 60, 0.22);
-    }
-
-    .parody-banner-inner {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      text-align: center;
-      font-size: 0.85rem;
-      font-weight: 600;
-    }
-
-    .parody-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      background: #f59e0b;
-      color: #172321;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 0.2rem 0.55rem;
-      border-radius: 999px;
-      flex-shrink: 0;
-    }
-
     /* Barre de navigation par pilules */
     .nav-ribbon {
       max-width: 1120px;
@@ -1267,22 +1227,7 @@
 <body>
   <a href="#contenu-notice" class="skip-link">Aller directement à la notice</a>
 
-  <!-- Bandeau parodique fixe -->
-  <div class="parody-banner" role="region" aria-label="Avertissement parodique">
-    <div class="parody-banner-inner">
-      <span class="parody-pill">
-        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-          <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
-          <line x1="12" y1="9" x2="12" y2="13"/>
-          <line x1="12" y1="17" x2="12.01" y2="17"/>
-        </svg>
-        2nd Degré
-      </span>
-      <span>PARODIE / BLAGUE ENTRE AMIS — Aucun service réel, aucune réservation active, aucune collecte de données.</span>
-    </div>
-  </div>
-
-  <!-- Navigation en pilules + lien vers V1 -->
+  <!-- Navigation en pilules -->
   <nav class="nav-ribbon" aria-label="Rubriques de la notice">
     <div class="nav-ribbon-inner">
       <div class="nav-links">
